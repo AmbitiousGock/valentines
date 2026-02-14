@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Surprise</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="letter">
+                    <p class="cursive-text">To my beloved girlfriend</p>
+                    <img src="envelope.png" alt="Our Photo" class="photo">
+                    <p class="click-instruction">Click anywhere to proceed</p>
+                </div>
+                <div class="pocket"></div>
+            </div>
+        </div>
+
+        <div class="new-card" id="newCard">
+            <div class="card-content">
+                <h1 class="card-title">My Dearest Khim,</h1>
+                <p class="card-message">
+                    Agi, happy Valentine's Day. I just want to tell you that I love you so, so much. 
+                    I’m sorry for all the mistakes I've made, but I promise I will make it up to you 
+                    for everything. That’s all—I love you very much, Agi.
+                </p>
+                <button class="continue-btn" id="continueBtn">
+                    <span class="circle-arrow">→</span>
+                    Continue
+                </button>
+            </div>
+        </div>
+
+        <div class="gallery-card" id="galleryCard">
+            <h2 class="gallery-title">Our Pictures Together</h2>
+            <div class="polaroid-container">
+                <div class="polaroid"><img src="img1.png" alt="Memory 1"></div>
+                <div class="polaroid"><img src="img2.png" alt="Memory 2"></div>
+                <div class="polaroid"><img src="img3.png" alt="Memory 3"></div>
+            </div>
+            <button class="continue-btn" id="galleryContinueBtn">
+                <span class="circle-arrow">→</span>
+                Continue
+            </button>
+        </div>
+
+        <div class="bouquet-card" id="bouquetCard">
+            <h2 class="final-title">Happy Valentine's</h2>
+            <div class="bouquet-container">
+                <img src="bouquet.png" alt="Flower Bouquet" class="bouquet-img">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
